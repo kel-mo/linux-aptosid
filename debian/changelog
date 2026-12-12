@@ -5,6 +5,9 @@ linux-aptosid (7.3-14) UNRELEASED; urgency=medium
     firmware to the board firmware. These are 5 patches from Xilin Wu's
     v2 series for mainline, and 1 to make the video region large enough
     for the Gen2 video firmware.
+  * arm64: wrap the kernel with stubble, so it boots with its own device
+    tree on the machines stubble knows, such as Qualcomm Snapdragon
+    laptops and the Radxa Dragon Q6A. Other machines boot as before.
 
  -- Kel Modderman <kelvmod@gmail.com>  Sat, 12 Dec 2026 15:37:55 +1000
 
