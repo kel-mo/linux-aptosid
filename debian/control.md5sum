@@ -11,7 +11,7 @@ aea59ab3e0c2596a408de97d55ad968b  debian/templates/image.postinst.in
 c10fb87accbb37aafeaa3d4347c969d7  debian/templates/image.postrm.in
 81a59f610b11d1d04d330c0c0d1ec82c  debian/templates/image.preinst.in
 5f670e46192710c3ed7caad2b49c5186  debian/templates/image.prerm.in
-8b1c58a41ae7e7bdabf090d71edc7108  debian/config/defines
+dc4acf6dd90ce3d1dd5a1e4f109999ab  debian/config/defines
 c8fa3d07fb1e4e4ce39fe05ce751b8e2  debian/config/amd64/defines
 51839a13d1d191dd19ba7ab5ba273682  debian/config/arm64/defines
 b293814ff9d4eb8d6d917dfcdeb1846c  debian/config/i386/defines
