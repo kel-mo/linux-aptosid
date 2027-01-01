@@ -117,3 +117,9 @@ features/acerhk/0068-acerhk_drop-call_bios-calls.patch
 features/acerhk/0069-acerhk_convert-to-platform-remove-callback-returning-void.patch
 features/acerhk/9999-acerhk-add-kbuild-hooks.diff
 
+
+# test only: TAS2783 speakers of HP laptops
+features/tas2783-hp/0001-ASoC-tas2783-sdw-use-the-BIOS-speaker-ID-in-the-firm.patch
+features/tas2783-hp/0002-ASoC-tas2783-sdw-find-the-calibration-data-of-HP-lap.patch
+features/tas2783-hp/0003-ASoC-tas2783-sdw-read-the-speaker-ID-of-HP-laptops.patch
+features/tas2783-hp/0004-test-only-say-which-firmware-and-calibration-are-use.patch

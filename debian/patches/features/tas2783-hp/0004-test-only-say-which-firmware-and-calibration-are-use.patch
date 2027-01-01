@@ -1,0 +1,42 @@
+From a4181cccf368ae55f84abc9d72dc008b5f7ea959 Mon Sep 17 00:00:00 2001
+From: Kel Modderman <kelvmod@gmail.com>
+Date: Fri, 1 Jan 2027 10:39:34 +1000
+Subject: [PATCH 4/4] test only: say which firmware and calibration are used
+
+---
+ sound/soc/codecs/tas2783-sdw.c | 5 +++--
+ 1 file changed, 3 insertions(+), 2 deletions(-)
+
+diff --git a/sound/soc/codecs/tas2783-sdw.c b/sound/soc/codecs/tas2783-sdw.c
+index 571d8a5..cfc15a2 100644
+--- a/sound/soc/codecs/tas2783-sdw.c
++++ b/sound/soc/codecs/tas2783-sdw.c
+@@ -672,7 +672,7 @@ static void tas2783_set_calib_params_to_device(struct tas2783_prv *tas_dev, u32
+ 		dev_err(tas_dev->dev,
+ 			"unique id not found in the calib data\n");
+ 	else
+-		dev_dbg(tas_dev->dev, "calib data update done\n");
++		dev_info(tas_dev->dev, "calib data update done\n");
+ }
+ 
+ static s32 tas2783_update_calibdata(struct tas2783_prv *tas_dev)
+@@ -721,7 +721,7 @@ static s32 tas2783_update_calibdata(struct tas2783_prv *tas_dev)
+ 
+ 	if (status != EFI_SUCCESS) {
+ 		/* Failed got calibration data from EFI. */
+-		dev_dbg(tas_dev->dev, "No calibration data in UEFI.");
++		dev_info(tas_dev->dev, "No calibration data in UEFI.");
+ 		return 0;
+ 	}
+ 
+@@ -1276,6 +1276,7 @@ static s32 tas_fw_load(struct tas2783_prv *tas_dev)
+ 	s32 ret;
+ 	u8 unique_id = tas_dev->sdw_peripheral->id.unique_id;
+ 
++	dev_info(tas_dev->dev, "trying fw binary %s\n", tas_dev->rca_binaryname);
+ 	tas_dev->fw_dl_task_done = false;
+ 	ret = request_firmware_nowait(THIS_MODULE, FW_ACTION_UEVENT,
+ 				      tas_dev->rca_binaryname, tas_dev->dev,
+-- 
+2.55.0
+
